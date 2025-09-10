@@ -1,6 +1,8 @@
 ## Hola I'm Dania!
-HTML, CSS, Bootstrap enthusiast 🎨
----JavaScript learner on the rise ⚡
+I am a Web Developer who is HTML, CSS, Bootstrap enthusiast 🎨  
+
+JavaScript learner on the rise ⚡  
+
 Learning something new with every new line of code ✨
 
 <!--
