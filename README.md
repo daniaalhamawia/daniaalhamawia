@@ -1,4 +1,7 @@
-## Hi there 👋
+## Hola I'm Dania
+HTML, CSS, Bootstrap enthusiast 🎨
+JavaScript learner on the rise ⚡
+Learning something new with every new line of code ✨
 
 <!--
 **daniaalhamawia/daniaalhamawia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
